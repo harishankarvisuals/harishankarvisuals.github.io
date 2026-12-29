@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harishankarvisuals.github.io/sitemap.xml
